@@ -1,0 +1,24 @@
+[project]
+name = "aoc-2026"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "nehat312",email = "nate.ehat@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.12,<4.0"
+dependencies = [
+    "requests (>=2.34.2,<3.0.0)",
+    "beautifulsoup4 (>=4.15.0,<5.0.0)",
+    "lxml (>=6.2.1,<7.0.0)",
+    "rich (>=15.0.0,<16.0.0)",
+    "percache (>=0.4.4,<0.5.0)",
+    "numpy (>=2.5.5,<3.0.0)",
+    "scipy (>=1.18.1,<2.0.0)",
+    "matplotlib (>=3.11.2,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"

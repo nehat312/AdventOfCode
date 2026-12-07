@@ -1,3 +1,23 @@
+# Secrets & AoC Personal Data (Required by AoC automation guidelines)
+secret/
+*.txt
+!requirements.txt
+
+# Caching (percache / dbm)
+.cache*
+__pycache__/
+*.py[cod]
+
+# Virtual Environments
+.venv/
+venv/
+
+# OS / Editor noise
+.DS_Store
+Thumbs.db
+
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

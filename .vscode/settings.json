@@ -1,0 +1,8 @@
+{
+    "editor.formatOnSave": false,
+    "editor.wordWrap": "off",
+    "editor.insertSpaces": true,
+    "editor.tabSize": 4,
+    "python.defaultInterpreterPath": "${workspaceFolder}/2026/.venv/Scripts/python.exe",
+    "python.terminal.activateEnvironment": true
+}
